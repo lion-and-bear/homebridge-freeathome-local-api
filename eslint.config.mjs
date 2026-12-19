@@ -24,6 +24,8 @@ export default [
       "package-lock.json",
       "eslint.config.mjs",
       "patch-homebridge-exports.mjs",
+      "jasmine.mjs",
+      "update-version.mjs",
     ],
   },
   ...compat.extends(
